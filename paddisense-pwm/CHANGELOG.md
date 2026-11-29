@@ -1,11 +1,56 @@
 # PaddiSense PWM — What's New
 
-## 2026.11.74.1
+## 2026.11.80
 
 - **No more false "DOOR MOVED BY HAND" right after Pond moves a door itself.** About a second after Pond opened or closed a
   door, PWM could send "DOOR MOVED BY HAND" for that door, because the door started moving before PWM had finished noting
   its own command. PWM now notes the command before it sends it, so its own moves never read as a hand move. A door
   really moved by hand still alerts.
+
+- **The Notifications test buttons read in full on a phone.** "Test — normal alert" and its partner no longer get cut short on a narrow screen; the buttons wrap onto a second line instead.
+
+- **Each pump card shows this run and this season.** You see hours run (measured), plus fuel and water used (worked out from the pump's fuel and flow rates). If a rate isn't set, the card tells you where to set it instead of showing 0.
+
+- **Pond no longer closes the door between two bays too early.** That door now waits until the lower bay has had its full Close supply time, as you set it. It still closes straight away if the lower bay goes over its maximum.
+
+## 2026.11.79
+
+- Diagnostics & Logs has one picker: choose what you want to see (Pump, Channel, Gate, Alert or Movement), then which
+  one, and its log shows below. Your choice is kept when you refresh.
+- A channel shows its level from Home Assistant for the last 24 hours. A gate shows only that door's moves and who
+  changed its bay's settings.
+
+## 2026.11.78
+
+- Pond's log now says each bay's own times. A bay set to close its supply after 30 min says "30 mins", not "15 min".
+- A bay that fills slowly is no longer reported as NO FLOW or a "possible stuck sensor". A slow, steady rise over an
+  hour counts as filling. "Stuck sensor" is now said only when the reading never changes; otherwise the alert says
+  "no rise — water is not arriving".
+- The trade-off: if a fill stops part-way (a door jams shut), NO FLOW can take up to about an hour longer to arrive.
+  A door that never lets water in is reported as before.
+
+## 2026.11.77
+
+- Behind-the-scenes tidy-up on the Paddocks page. Nothing you see changes.
+
+## 2026.11.76
+
+- **The Alerts list on Diagnostics & Logs now shows each alert.** In 2026.11.75 every row of the new list showed as an
+  empty line: the alerts were recorded, but the list could not draw them. Each row now shows the alert, its paddock, and
+  "not sent" when it reached nobody; tap it for the full message. The list also sits in the same box as the Activity
+  list below it.
+
+## 2026.11.75
+
+- **Every alert is now kept, and you can look at it again.** Diagnostics & Logs has a new **Alerts** list: every alert PWM
+  tried to send in the last 24 hours, 7 days or 30 days, newest first, for any paddock and any alert, not just pumps. Tap
+  one to see the full message, what it was about (the door, bay or pump), who it went to, and every time it was sent. An
+  alert that reached nobody is listed too, with the reason (for example, no notification group is ticked for it). Alerts
+  are kept for 90 days.
+- **The two Pond alerts that looked the same on your phone now say different things.**
+  - A door Pond wants open that has not opened: **POND: DOOR NOT OPEN**, "Check K12 B1 supply".
+  - A supply channel sensor Pond cannot read: **POND: CHANNEL UNREADABLE**, "Check channel sensor K12 B1".
+  - Every notification group that got the old alert gets both, and a group set to critical stays critical.
 
 ## 2026.11.74
 

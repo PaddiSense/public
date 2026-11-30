@@ -3,6 +3,428 @@
 > Plain-English release notes. The full technical changelog lives in the source repo
 > (`CHANGELOG.md`); this is the version that ships in the catalog.
 
+## 2026.11.2.252
+No change you will see: a release check now recognises the existing access checks on four admin pages.
+
+## 2026.11.2.251
+An admin limited to some regions can no longer end or share a farm's ownership, or import a map file onto a farm, outside their own regions.
+
+## 2026.11.2.250
+Test-only change; nothing you will see.
+
+## 2026.11.2.249
+An admin limited to some regions can no longer import RTR data into another region or move a farm into a region they don't have.
+
+## 2026.11.2.248
+Test-only change; nothing you will see.
+
+## 2026.11.2.247
+Changing alerts, regions, the region map or running the self-test now needs an admin with access to every region.
+
+## 2026.11.2.246
+Admins limited to some regions now see only their own regions' farms, growers and records, and can't give themselves more access.
+
+## 2026.11.2.245
+Test-only change; nothing you will see.
+
+## 2026.11.2.244
+Internal safety change: if a database rollback ever leaves the land history writers in the wrong mode, GSM repairs them at its next start.
+
+## 2026.11.2.243
+Test-only change; nothing you will see.
+
+## 2026.11.2.242
+Test-only change; nothing you will see.
+
+## 2026.11.2.241
+Internal housekeeping; nothing you will see.
+
+## 2026.11.2.240
+Test-only change; nothing you will see.
+
+## 2026.11.2.239
+Test-only change; nothing you will see.
+
+## 2026.11.2.238
+Clicking a paddock on the map now opens it under the current season in the tree.
+
+## 2026.11.2.237
+Internal safety change: paddock and land history records can no longer be edited, only added to by GSM itself.
+
+## 2026.11.2.236
+Importing an older season no longer redraws this season's paddock shapes; any shape change is held for you to review.
+
+## 2026.11.2.235
+Internal safety change: if GSM's request-role setting names a role it can't use, GSM refuses requests instead of running them with full database rights.
+
+## 2026.11.2.234
+Internal safety change: CRM history records can no longer be edited, only added to by GSM itself.
+
+## 2026.11.2.233
+Internal safety change: a contact's consent history can no longer be edited, only added to by GSM itself.
+
+## 2026.11.2.232
+Near Me's Back button only takes you back to a GSM page.
+
+## 2026.11.2.231
+Internal tidy-up; no change you will see.
+
+## 2026.11.2.230
+Map data for a user with no region, or an unknown one, now shows nothing rather than everything.
+
+## 2026.11.2.229
+The admin map now shows each person only the data they are allowed to see.
+
+## 2026.11.2.228
+Rebuilding a data set keeps working once GSM runs with its own limited database login.
+
+## 2026.11.2.227
+Background tidy-up keeps working once GSM runs with its own limited database login.
+
+## 2026.11.2.226
+Housekeeping keeps working once GSM runs with its own limited database login.
+
+## 2026.11.2.225
+The map's tiles and pending paddocks now show only your own region's data.
+
+## 2026.11.2.224
+
+No visible change.
+
+## 2026.11.2.223
+
+What's Near Me now has a Back button to the card you came from; Farm Planning fits the screen with its tabs in the top bar.
+
+## 2026.11.2.222
+GSM starts safely on an older box even if some old data needs tidying first; the self-test page shows what to fix.
+
+## 2026.11.2.221
+
+On the Crops Near Me map, crops with no variety now show and filter, and the crop card's button reads Open Details.
+
+## 2026.11.2.220
+The map's paddock and crop lists show only the regions you look after.
+
+## 2026.11.2.219
+
+The crop card's buttons on the Crops Near Me map are easier to tap.
+
+## 2026.11.2.218
+
+Crops Near Me has a "Map - All Crops" button: every crop this season on a map, coloured by variety.
+
+## 2026.11.2.217
+
+The Crop and Fallow import preview can no longer fail because of its crop-type check.
+
+## 2026.11.2.216
+
+Near Me and Crops Near Me now always show this season's crops (CY27), and the map colours paddocks by crop straight away.
+
+## 2026.11.2.215
+
+Farm Planning: the Plan map says when it's loading, keeps your last view if GSM can't be reached (and holds saving until it's back), and says what to do when a farm or business has nothing to show yet.
+
+## 2026.11.2.214
+
+Farm Planning: a new Plan map shows a business's farms and their paddocks on one map, with each paddock's irrigated or dryland answer.
+
+## 2026.11.2.213
+
+Behind the scenes: the Farm Planning pages' styles now match the approved design.
+
+## 2026.11.2.212
+
+Behind the scenes: GSM now tells PaddiSense Admin on every check-in whether it can send alerts.
+
+## 2026.11.2.211
+
+No change you'll see: a fix to one of GSM's own tests.
+
+## 2026.11.2.210
+
+Behind the scenes: if the daily backup fails, it now waits longer between retries, and the alert says why the backup is late.
+
+## 2026.11.2.209
+
+Portal sign-in: if your two-step sign-in was reset by your GSM office, you now get an email code to finish signing in, instead of going straight in on your password.
+
+## 2026.11.2.208
+
+Behind the scenes: the change history of bays and paddocks is protected the same way.
+
+## 2026.11.2.207
+
+Behind the scenes: the change history of your records is now protected so only the system itself can write it.
+
+## 2026.11.2.206
+
+On the staff decision-help editor, buttons a person's role can't use are now greyed, with a note saying which role they need.
+
+## 2026.11.2.205
+
+On the phone Events page, choosing All in a filter now shows every event instead of an error.
+
+## 2026.11.2.204
+
+In decision help, New draft is greyed with the reason when you cannot create drafts.
+
+## 2026.11.2.203
+
+Behind the scenes: GSM now checks that each box registration really came from Admin for that box.
+
+## 2026.11.2.202
+
+Changing a staff password now signs that account out everywhere else.
+
+## 2026.11.2.201
+
+The Farm Planning tile now opens the planning map.
+
+## 2026.11.2.200
+
+GSM's self-check now says when Home Assistant needs a restart to load the latest GSM proxy.
+
+## 2026.11.2.199
+
+Behind the scenes: only staff can switch benchmarking on or off, and every switch is recorded.
+
+## 2026.11.2.198
+
+The portal's season-snapshot count now counts only your own farms.
+
+## 2026.11.2.197
+
+Behind the scenes: an automatic check now proves GSM refuses forged saves on real pages. Nothing changes for you.
+
+## 2026.11.2.196
+
+Behind the scenes: GSM can now store crop-greenness (NDVI) maps on a 10 m grid. Nothing new to see yet.
+
+## 2026.11.2.195
+
+Printing a farm plan with nothing changed since your last print now reuses that version instead of saving a new one.
+
+## 2026.11.2.194
+
+Behind the scenes: Farm Planning now checks one list of who may do what. Nothing changes for anyone today.
+
+## 2026.11.2.193
+
+**Staff screens only.** Nothing changes for growers.
+
+## 2026.11.2.192
+
+**Staff screens only.** The Self-Test page lists its checks alphabetically. Nothing changes for growers.
+
+## 2026.11.2.191
+
+**No change for anyone.** Test tooling only.
+
+## 2026.11.2.190
+
+**Staff screens only.** Nothing changes for growers.
+
+## 2026.11.2.189
+
+**Staff screens only.** Saving on a staff page that has been open a long time may now ask you to reload first. Nothing changes for growers.
+
+## 2026.11.2.188
+
+**Staff screens only.** Groundwork for paddock NDVI and yield maps. Nothing changes for growers yet.
+
+## 2026.11.2.187
+
+**Staff accounts only.** A staff member on a temporary password must change it before any other GSM page opens. Nothing changes for growers.
+
+## 2026.11.2.186
+
+**Staff screens only.** Nothing changes for growers.
+
+## 2026.11.2.185
+
+**Staff screens only.** Nothing changes for growers.
+
+## 2026.11.2.184
+
+**Staff screens only.** The self-test no longer calls a disabled safety trigger armed. Nothing changes for growers.
+
+## 2026.11.2.183
+
+**Staff screens only.** A farm's own SAP number is no longer replaced by its business's number. Nothing changes for growers.
+
+## 2026.11.2.182
+
+**Staff screens only.** Farm plans can flag a paddock whose recorded irrigation disagrees with the mapped land cover. Nothing changes for growers.
+
+## 2026.11.2.181
+
+**For staff.** GSM can now import the mill's harvest deliveries and place each one on the right paddock, or hold it for a person to check. Yields from deliveries follow. Nothing changes on your screens yet.
+
+## 2026.11.2.180
+
+**Behind the scenes only.** Tighter checks on the permanent farm and paddock IDs added in .175. Nothing you see changes.
+
+## 2026.11.2.179
+
+**Behind the scenes, for staff.** GSM can now record that a person confirmed whether a paddock is irrigated, and asks again if your PaddiSense box later says otherwise. Nothing on your screens changes yet.
+
+## 2026.11.2.178
+
+**Staff screens only.** Long tile names on the GSM home screen no longer break in the middle of a word. Nothing changes for growers.
+
+## 2026.11.2.177
+
+**Staff screens only.** Grower Services operators can now edit, delete and merge products, crops and varieties, applicators and sample types, not only admins. Nothing changes for growers.
+
+## 2026.11.2.176
+
+**Staff screens only.** GSM's pages take on the new PaddiSense look. Nothing changes for growers.
+
+## 2026.11.2.175
+
+**Behind the scenes only.** Every farm and paddock in GSM gets a permanent ID that will match the same paddock on your PaddiSense box. Nothing you see changes yet.
+
+## 2026.11.2.174
+
+**Staff screens only.** Data Management's entry pages get their final names and a step guide, admins get one Lists page for every shared list, and the near-me card shows the right Irrigated / Dryland label. Nothing changes for growers.
+
+## 2026.11.2.173
+
+**Behind the scenes only.** GSM gains the tables that will let every PaddiSense app share one set of lists (crops, chemicals, roles and so on). Nothing you see changes yet.
+
+## 2026.11.2.172
+
+**Staff screens only.** Data Management gains a Review pending changes page and a Held boundaries page. Regions are edited in one place, Region mapping. Export data covers the whole industry within each staff member's regions. Nothing changes for growers.
+
+## 2026.11.2.171
+
+**Staff screens only.** Data Management is one page, with one Import data door for every file type. The import history shows how to undo each import, or says plainly where an import can't be undone there. Nothing changes for growers.
+
+## 2026.11.2.170
+
+Dam levels on the Hub and the phone Stats page now refresh on their own every 6 hours, so they don't go out of date.
+
+## 2026.11.2.169
+
+GSM staff can fill in harvest tonnes and moisture that older Farm harvests left blank, and undo it. A figure someone typed by hand is never changed.
+
+## 2026.11.2.168
+
+On a phone, the Stats page now ends with a Dam storage card. For each of the four dams it shows how full the dam is, a bar, its volume against its capacity, and inflow and outflow where the source publishes them.
+
+## 2026.11.2.167
+
+The Home screen tiles have a lighter look: a light card with a coloured band and icon for each group.
+
+## 2026.11.2.166
+
+The Hub's water card shows all four Riverina dams again. Hume and Dartmouth now read from their working sources. Dartmouth's reading carries its own date, as its source updates a few days behind.
+
+## 2026.11.2.165
+
+Harvests recorded in PaddiSense Farm now show their tonnes and moisture in GSM, including a harvest recorded as 0.
+
+## 2026.11.2.164
+
+GSM has a new layout: the side menu is gone, and the Home screen shows 9 group tiles. Each page's top bar has Home and Back buttons and shows where you are.
+
+## 2026.11.2.163
+
+Behind the scenes only: unused code tidied. Nothing you see changes.
+
+## 2026.11.2.162
+
+When you record an event on the map or in the portal, the date now starts empty: tap Today, Yesterday or Pick a date. This stops an event being saved under today's date by mistake.
+
+## 2026.11.2.161
+
+Behind the scenes only: GSM now uses the same number library version as Farm, so the two can share their map and analysis code. Nothing you see changes.
+
+## 2026.11.2.160
+
+**MapRice import list: the count now shows only what is new to look at, and how much is still waiting from earlier imports.**
+
+## 2026.11.2.159
+
+**MapRice import: re-importing the same file shows what is new and what is still waiting, and every item has a button to open it.**
+
+## 2026.11.2.158
+
+**SAP farm import: waiting MapRice blocks are never placed over a hand-drawn paddock, and an undo that can't take a block back now says which one and why.**
+
+## 2026.11.2.157
+
+**SAP farm import: the result now shows how many rows matched a farm GSM already had, and MapRice blocks that were waiting for a new farm are placed when SAP adds it.**
+
+## 2026.11.2.156
+
+**Import preview: when a paddock can't be merged because the paddock it would join is waiting for a check, the preview now says so.**
+
+## 2026.11.2.155
+
+**Import: for a farm with no PaddiSense paddocks, MapRice's Crop and Fallow file now replaces its paddocks in one go (hand-drawn ones are kept). The preview shows one card per farm. Map: changing Irrigated/Dryland or moving a farm to another business now updates the tree straight away.**
+
+## 2026.11.2.154
+
+**MapRice can now merge paddocks.** When a MapRice block covers two or more paddocks, they become one: the paddock that stays keeps its history and takes this season's crops, plantings and events; earlier seasons stay with the paddocks as they were. Hand-drawn and PaddiSense paddocks are never merged away, and the import's Undo puts everything back.
+
+## 2026.11.2.153
+
+**Import: the old SAP planting survey can no longer be placed by hand either. MapRice's Crop and Fallow file replaces it.**
+
+## 2026.11.2.152
+
+**Map: the paddock list and the map now update straight away when you rename, delete, redraw, merge or cut a paddock — no page refresh — and saving no longer zooms the map out.**
+
+## 2026.11.2.151
+
+**MapRice's Crop and Fallow file now replaces the SAP planting survey.** Each MapRice run retires the survey crops on the paddocks it plants, and a MapRice crop steps aside once PaddiSense has its own sowing there. The run lists both, and Undo puts them back. A crop waiting for its paddock's outline now says which outline it waits on.
+
+## 2026.11.2.150
+
+**A deleted PaddiSense sowing no longer stops a MapRice crop.**
+
+## 2026.11.2.149
+
+**MapRice fills empty PaddiSense paddocks only.** If your PaddiSense paddock has no crop recorded for the season, the MapRice crop is added; if PaddiSense already has one, it is left as it is.
+
+## 2026.11.2.148
+
+**Safer MapRice renames.** A paddock only takes MapRice's name when the two shapes really are the same paddock; a paddock MapRice has split into two is shown to staff instead of renamed. A small colour fix in the event wizard.
+
+## 2026.11.2.147
+
+**MapRice files now name, draw and plant every paddock except the ones your farm keeps.** Paddocks from PaddiSense, or drawn or imported by hand in Grower Services, keep their name and shape, and MapRice crops are not put on PaddiSense paddocks; these are counted, not listed one by one. A paddock MapRice calls by another name takes MapRice's name (its history stays with it). Irrigated or dryland now carries over when paddocks are merged, cut or replaced.
+
+## 2026.11.2.146
+
+**MapRice crop and fallow maps now update paddock boundaries in Grower Services.** A new shape replaces the old one (the old one is kept and can be put back). A change that would take ground from a paddock your farm drew itself is held for staff to check, and big changes are listed. The old MapRice "Paddock Export" import is gone.
+
+## 2026.11.2.145
+
+**Grower Services pages work better on a phone.** Bigger text and buttons on the grower card, a Call button that lists who to ring, crop zones coloured by variety on the map, and the event wizard fits small phones.
+
+## 2026.11.2.144
+
+**Recording an event on your phone is clearer.** The step counter shows where you really are. When Next is grey, a line tells you what is still needed. The applicator you pick is clearly marked, and if your farm has only one it is picked for you.
+
+## 2026.11.2.143
+
+On the GSM map, clicking a crop zone now opens its paddock on the right, where you can edit the crop. The black box that appeared around a clicked zone is gone.
+
+## 2026.11.2.142
+
+After a database-password reset on your box, this add-on keeps talking to the rest of PaddiSense straight
+away. It no longer needs a restart first.
+
+## 2026.11.2.141
+
+- MapRice crops now show in the tree; a crop whose ground is already taken is listed, not hidden.
+- Recording an older sowing or harvest no longer changes what a paddock shows as its current crop.
+- Staff: a page to review MapRice rows that were held back, with a safe undo.
+- The land plan prints from a link instead of a pop-up window.
+
 ## 2026.11.2.140
 
 - Staff, please note: MapRice crops imported in this version do not appear in the paddock tree until the next update, so wait for it before importing MapRice. Before importing the nutrient workbook, undo any earlier nutrient import still shown as applied.

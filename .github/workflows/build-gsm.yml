@@ -102,6 +102,10 @@ jobs:
       GSM_DB_NAME:     gsm
       GSM_DB_USER:     postgres
       GSM_DB_PASSWORD: homeassistant
+      # The request role (R173, gsm_req): init_db provisions it as the superuser ONLY when this is set, and the boot
+      # narrowing (history writers, benchmark switch) runs only once it exists. The box's test cluster has gsm_req;
+      # without this CI never had it (GSM .252 CI: 3 red). A throwaway CI-only password, not a secret.
+      GSM_DB_REQ_PASSWORD: ci-req-not-a-secret
 
     steps:
       - name: Checkout private source

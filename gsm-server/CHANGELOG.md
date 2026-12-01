@@ -3,6 +3,114 @@
 > Plain-English release notes. The full technical changelog lives in the source repo
 > (`CHANGELOG.md`); this is the version that ships in the catalog.
 
+## 2026.12.5.15
+On the phone, add a new contact person to a grower: open People on the grower card and tap Add contact. A Record contact button now sits at the top of every business page.
+
+## 2026.12.5.14
+- Staff can only see and edit the contacts in the regions they look after when working on a farm from the map.
+
+## 2026.12.5.13
+- Staff can only accept or reject a grower's boundary changes in the regions they look after.
+
+## 2026.12.5.12
+- On older installs, a paddock's alternative names are tied back to their paddock again when GSM starts, so they can no longer be left pointing at a deleted paddock.
+
+## 2026.12.5.11
+What's Near Me keeps the map on you while you drive; drag the map or tap a farm to look around, then tap Re-centre.
+
+## 2026.12.5.10
+- Staff limited to some regions can no longer open a grower's boundary push that their own review list does not show them.
+
+## 2026.12.5.9
+- Staff limited to some regions no longer learn whether a farm number is used in a region they cannot see.
+
+## 2026.12.5.8
+- The map's events layer shows only events from the regions you are given.
+
+## 2026.12.5.7
+- Admins and staff only see and change the regions they are given.
+
+## 2026.12.5.6
+- Test-only change; nothing you will see.
+
+## 2026.12.5.5
+- Test-only change; nothing you will see.
+
+## 2026.12.5.4
+- Test-only change; nothing you will see.
+
+## 2026.12.5.3
+- Test-only change; nothing you will see.
+
+## 2026.12.5.2
+- The map and page top bars, their buttons and the map's filters are smaller on a desktop screen; phones and touch screens keep the larger buttons.
+
+## 2026.12.5.1
+- No change of its own: brings this water work up to date with the latest GSM.
+
+## 2026.12.5
+- When the water sources are down, the Water page keeps the last good readings and says the refresh got no readings.
+
+## 2026.12.4.2
+- No change of its own: brings this map work up to date with the latest GSM.
+
+## 2026.12.4.1
+- Picking a large region on the map now moves the map to it.
+
+## 2026.12.4
+Internal (review branch, not on DEV): the map paddock list is capped and region-filtered on the server; the map says when it shows only the nearest paddocks and fetches more as you move.
+## 2026.12.3.4
+- Test-only change; nothing you will see.
+
+## 2026.12.3.3
+- Typing in the business box on the Farm tab now shows only businesses that match, with the exact name at the top, and says "No match" when nothing does.
+
+## 2026.12.3.2
+- Pressing Refresh Now on the water page no longer makes you wait: the fetch runs in the background and the page updates itself when it finishes.
+
+## 2026.12.3.1
+- The import's note about a paddock that became a PaddiSense paddock now says its crop was left as it was.
+- Importing the same MapRice file again now clears the earlier import's waiting crop wherever the crop is placed.
+- If a paddock becomes a PaddiSense paddock between the preview and the import, the import leaves it and its crop alone, and says so.
+- When MapRice's blocks no longer line up with a farm's paddocks, GSM now takes MapRice's layout for that farm: paddocks that match keep their history, paddocks MapRice split are retired into the new ones, and the crop lands where MapRice drew it. Farms with PaddiSense paddocks are never changed this way, the preview lets staff keep a farm on the earlier import rules, and Undo puts everything back. Importing the same file again now settles the crop cards the earlier import held.
+- When staff make a new paddock from a MapRice shape the import held, GSM now refuses it if it would lie over part of a paddock already there, and names that paddock so the crop can be placed on it instead.
+
+## 2026.12.3
+The map: with All regions and a large area, paddocks show from zoom 12 (or after picking a region, business or farm) with a note saying so, and the map opens on Australia: no more freezing. After a failed load the map tries again when you move. Error messages no longer show codes.
+
+## 2026.12.2.2
+- A paddock event, planting, crop stage or irrigation saved without a date is now refused with a message, instead of quietly being dated today.
+
+## 2026.12.2.1
+- Land plan: if the irrigation list fails to reload, the paddocks already shown stay, and a refused change puts the old choice back.
+
+## 2026.12.2
+The map: paddock names sit centred on their paddock and only show where they fit; farm names always show; draw and measure instructions show at the foot of the map instead of under the top bar; Edit farm from the right-click menu opens the right farm; the Farm plan panel no longer covers Save and Cancel; the edit tools show their icons; messages no longer block the buttons under them; on a tablet, closing Record event closes the panel again.
+
+## 2026.12.1
+The map: farm and paddock lists are one tidy full-width column (long names wrap inside their box); search results no longer overlap; when the server is busy or restarting the map says so instead of "unexpected answer"; zooming quickly no longer loads every step; Farm plans on a tablet shut the panel so the map is visible.
+
+## 2026.11.2.259
+Behind the scenes: GSM's developer test tools install cleanly again. Nothing changes for staff.
+
+## 2026.11.2.258
+A slimmer top bar: smaller Home, Back and page buttons and text. The business / region box over the map is gone (the Where card in the panel still names the place).
+
+## 2026.11.2.257
+Behind the scenes: GSM's own test runs can no longer overwrite the record of the last restore check, so the Rebuild page's restore proof shows only real presses.
+
+## 2026.11.2.256
+The map is quicker zoomed out: farm and paddock names appear once you zoom in far enough to read them. The "On the map" box starts closed.
+
+## 2026.11.2.255
+The map has its new layout (the approved V16 mock): one card per pick, a tools menu on long-press or right-click, a bottom sheet on tablets and phones, and the paddock tree is gone in favour of search and the Where card.
+
+## 2026.11.2.254
+Map search and the map only ever show the regions you are allowed to see.
+
+## 2026.11.2.253
+The GSM map is rebuilt: one map context, faster search, and edits that refuse a stale or locked paddock instead of overwriting it.
+
 ## 2026.11.2.252
 No change you will see: a release check now recognises the existing access checks on four admin pages.
 

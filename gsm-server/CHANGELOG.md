@@ -3,6 +3,51 @@
 > Plain-English release notes. The full technical changelog lives in the source repo
 > (`CHANGELOG.md`); this is the version that ships in the catalog.
 
+## 2026.12.5.27
+
+- Behind-the-scenes fix: staff map permissions treat a region name the same whatever its letter case.
+
+## 2026.12.5.26
+
+- Behind-the-scenes fix: every "this season" figure (Hub, Rice Area, owner and farm cards, Benchmark, phone events) now follows the season whose dates hold today.
+- The phone Events list's season chips mark this season by its dates, not the season flag.
+
+## 2026.12.5.25
+
+- Behind-the-scenes fix: a farm share dated to start later no longer counts as current (what a farm box syncs, Admin's farm list, the self-test).
+- Behind-the-scenes fix (follow-up): a farm share with an end date set is treated as ended, as before; only a share dated to start later now waits until it starts.
+
+## 2026.12.5.24
+
+- When one water source is down, its dams and river gauges keep their last reading, marked "Not updated", instead of going blank.
+- The Water page charts show a dam the source didn't answer as "Not updated" instead of its old figure, and its last-reading time is shown in local time.
+- Water page charts now show a gap on days a dam's reading didn't update, instead of joining the line across them.
+
+## 2026.12.5.23
+Behind the scenes: staff can accept a boundary upload only into a farm in their own regions, and two staff accepting at once can't slip past that check.
+
+## 2026.12.5.22
+Behind the scenes: a staff member sees an upload filed under another region's farm listed apart, and can't open that farm.
+
+## 2026.12.5.21
+Behind the scenes: the map's farm list shows staff only the uploads in their own regions.
+
+## 2026.12.5.20
+Behind the scenes: the map shows staff only the boundary uploads in their own regions.
+
+## 2026.12.5.19
+Behind the scenes: a farm you can't see now looks exactly like one that doesn't exist, and the farm panel says so in plain words.
+
+## 2026.12.5.18
+Behind the scenes: checks that keep GSM's page layout consistent. Nothing you see changes.
+
+## 2026.12.5.17
+Behind the scenes: GSM starts up more reliably after a database password change.
+
+## 2026.12.5.16
+
+- Behind the scenes: your region is now saved in one consistent form when your box enrols, and staff get a health check that spots a box whose region doesn't match a known region. Nothing changes on your screens.
+
 ## 2026.12.5.15
 On the phone, add a new contact person to a grower: open People on the grower card and tap Add contact. A Record contact button now sits at the top of every business page.
 

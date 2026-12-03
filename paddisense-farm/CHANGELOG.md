@@ -1,5 +1,138 @@
 # PaddiSense Farm — What's New
 
+## 2026.12.1.7
+- A paddock that would move onto a hidden farm now waits on its current farm; the screen to move or keep it follows in the next Farm update.
+
+## 2026.12.1.6
+- No change you will see: more checks that a damaged shapefile upload gets a plain message.
+
+## 2026.12.1.5
+- If you edit or delete an event that was already sent to GSM, GSM is now told about the change.
+- A spray job recorded more than 30 days after it was done now says that its raw weather readings are no longer held.
+
+## 2026.12.1.4
+- Behind the scenes: Farm never overwrites its key file, and the self-test now warns if that key file is empty.
+
+## 2026.12.1.3
+- Adding a field from your machine data, or bringing one across from GSM, no longer makes a paddock with no farm.
+- If the field belongs to a machine farm that is hidden, it stays waiting and nothing is added; the message says which farm its
+  paddocks went to.
+
+## 2026.12.1.2
+
+When your box files a paddock under a farm at the same moment it tidies away an empty farm, the paddock now stays visible
+under its farm.
+
+## 2026.12.1.1
+- A new paddock now has to be put in a farm, so it can no longer disappear from the list after you save it.
+- If a paddock went missing that way, it now shows under "Unfiled". Click it and pick its farm to put it back.
+
+## 2026.12.1
+
+**A damaged machine file says so plainly.** If a yield-monitor or sprayer zip is cut short or broken, Farm now tells you it
+could not read the file instead of showing a technical error.
+
+## 2026.11.10.7
+
+**Records ask for the date.** A new record no longer picks today for you. Tap Today, Yesterday or Pick Date. The buttons are
+bigger.
+
+**A spray on the phone needs its water rate and weather.** Next stays grey until the water rate and the start, middle and end
+weather (temperature, wind speed, wind direction) are filled in. If the weather can't be captured, type it in. Imported sprays
+and records made elsewhere stay as they were.
+
+**Map layer buttons fit small phones** in two rows.
+
+**The Import Hub lasso selects points**, so you can pick part of a yield log by drawing around it.
+
+## 2026.11.10.6
+
+**Big yield files open in the Import Hub.** A harvester's yield log with tens of thousands of points used to freeze the page
+while its preview map loaded. The points now show as small dots and the map opens in a second or two. You can also tap a point to
+select it.
+
+## 2026.11.10.5
+
+**The event wizard fits small phones.** On a narrow phone the product row in a chemical record no longer runs off the screen.
+
+## 2026.11.10.4
+
+**Recording an event on your phone is clearer.** The step counter shows where you really are, a line tells you what is still needed when Next is grey, and the applicator you pick is clearly marked (if your farm has only one, it is picked for you).
+
+## 2026.11.10.3
+
+After a database-password reset on your box, this add-on keeps talking to the rest of PaddiSense straight
+away. It no longer needs a restart first.
+
+## 2026.11.10.2
+
+- Map: a ticked layer is the one switch. Untick a satellite (NDVI), pH, EM, yield or as-applied layer in the tree and its picture
+  goes, whether its panel is open or not. Pressing NDVI on the top bar no longer puts every paddock's picture up. "All paddocks"
+  ticks every NDVI layer, and pressing it again unticks them. Picking a date or map in a panel ticks that paddock's layer.
+- Map: a colour legend in the bottom-right corner lists each range with its colour for every coloured map on screen.
+- Import Hub: deleting the file you are reviewing also removes its preview from the map.
+
+## 2026.11.10.1
+
+- Satellite (NDVI): the list of capture dates is folded away under one line that says which date you are looking at and how
+  many there are ("Captured 10 Nov 2026 · 3 dates"). Tap it to open the list; the ‹ › arrows still step through the dates.
+
+## 2026.11.10.0
+
+- Nothing you will see: a security fix to how the read-only access key is read from your settings.
+
+## 2026.11.9.69
+
+- Prescription page: the buttons wait until your paddock has loaded, instead of showing an error if pressed too early.
+
+## 2026.11.9.68
+
+- Satellite (NDVI) pictures now set themselves up: the satellite login comes with your Farm licence from PaddiSense, so there is
+  nothing to enter on the box.
+- Self-test shows whether the satellite login is present and where it came from, never the login itself.
+
+## 2026.11.9.67
+
+- Satellite (NDVI) pictures: Farm now checks passes even when much of the region is cloudy, in case your paddock was clear.
+- The capture list shows every satellite pass. One with no picture is greyed out and says why, e.g. "Cloud 90%".
+
+## 2026.11.9.66
+
+- The farm tree no longer shows a business twice. A paddock brought in from GSM no longer adds a second copy of your business
+  under GSM's spelling of the name, and a business with no farms isn't listed.
+
+## 2026.11.9.65
+
+- A new install starts on the current season (CY27, 1 May 2026 – 30 April 2027), so there is nothing to set up.
+- Adding a season is simpler: it starts the day after the last one ends and you only choose how many months it runs. Two seasons a
+  year work too (6 months each). Seasons can no longer overlap or leave a gap, and changing one season's dates moves the next one with it.
+
+## 2026.11.9.64
+
+- Status labels (the small coloured tags) have darker text, so they are easier to read.
+
+## 2026.11.9.63
+
+- Map: ticking an NDVI, pH, EM, Yield or As-applied map also opens its panel; the date you pick there is the one that stays on the
+  map and prints.
+
+## 2026.11.9.62
+
+- Map: NDVI, pH, EM, Yield and As-applied maps can be ticked in the tree to stay on the map, like any other layer — they stay on
+  when you click the map, and they print with their colour scale in the legend.
+
+## 2026.11.9.61
+
+- Map: clicking a crop zone now offers **Edit crop** — set its crop, variety, sow date and seed rate in one place.
+- A crop zone and its sowing event stay in step: change one and the other follows.
+- A crop zone drawn inside a sown bay takes that bay's crop and variety, and every crop zone shows a label.
+
+## 2026.11.9.60
+
+- Import Hub: Google Earth files (.kml and .kmz) can be imported — their field shapes come in like any boundary file. A file that
+  holds only map pins says so.
+- Events recorded across several bays or crop zones now reach Grower Services bay by bay.
+
 ## 2026.11.9.59
 
 - Farm map: hold Ctrl (or Shift) and click two or more paddocks' pH, EM or yield rows to see them together on one colour scale — as

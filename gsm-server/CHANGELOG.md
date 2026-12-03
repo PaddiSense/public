@@ -3,6 +3,76 @@
 > Plain-English release notes. The full technical changelog lives in the source repo
 > (`CHANGELOG.md`); this is the version that ships in the catalog.
 
+## 2026.12.5.48
+Held boundaries: the map shows GSM's paddocks (named) under the MapRice shape's outline, and how much they overlap. Import results: find a farm by its number, Farm Ref or business; farms with nothing changed are folded into one line. Farm Planning: the business search is the same as the GIS map's.
+
+## 2026.12.5.47
+No change you will see: two small safety fixes to Rice watch's server side.
+
+## 2026.12.5.46
+Season capture: change the same thing on several paddocks at once (stage, product, rate, date, method or sowing details), checked before it saves.
+
+## 2026.12.5.45
+No change you will see yet: Rice watch gets its server side (each farm's Real Time Rice link, kept sealed; a daily read of
+the crops and their satellite curves; the list of paddocks that need a look). The Rice watch screens follow.
+
+## 2026.12.5.44
+Season capture: change the date, crop stage or water rate of a chemical application.
+
+## 2026.12.5.43
+No change you will see yet: the saved brews list and editing many records at once get their server side; the Season capture screens for them follow.
+
+## 2026.12.5.42
+Season capture: change a paddock's sowing date, and choose which fertiliser lines recorded at sowing move with it.
+
+## 2026.12.5.41
+Farm Planning's Plan map: a list of each farm's paddocks with their areas, a paddock's details, setting Irrigated or Dryland on many paddocks at once, and "Which is right?" when PaddiSense and GSM disagree.
+
+## 2026.12.5.40
+Season capture: changing a sowing date offers to move its fertiliser with seed and sowing urea too; any you had already re-dated stay where you put them. A date outside the record's season is refused with a plain message.
+
+## 2026.12.5.39
+Season capture: record the sowing rate (kg/ha) when you sow, or set it later on the paddock's card; a paddock is complete only once its sowing rate is in. Failure messages now read as failures, in plain words.
+
+## 2026.12.5.38
+Season capture: the paddock cards now load, with each paddock's sowing, applications, chemicals and nutrient totals, and how many paddocks are complete (a sowing needs its date and rate). Sow records the sowing and its fertiliser with seed and sowing urea in one go, linked to the sowing. A line can be edited or deleted from its card.
+
+## 2026.12.5.37
+Season capture: "Same as paddock…" copies one paddock's sowing and fertiliser lines to the selected paddocks, adding only what each is missing.
+
+## 2026.12.5.36
+Season capture: record a chemical application on one paddock or many (date, crop stage, products and rates, applicator, water rate), and save a tank mix as a brew that every staff member can pick.
+
+## 2026.12.5.35
+Season capture: add a fertiliser application to one paddock or many at once, and edit or delete a line. Leave the date blank and each paddock gets an estimated date from its sowing, marked "est." until someone sets it.
+
+## 2026.12.5.34
+New for staff on a computer: **Season capture** (In the field). Pick a business, farm and crop year to see every paddock's sowing and applications, how many are complete, and sow one paddock or many at once. Adding applications, chemicals, editing and copying follow next.
+
+## 2026.12.5.33
+
+No change you will see: GSM's developer tests now run on stand-in keys and can no longer read or touch the real security keys on the box.
+
+## 2026.12.5.32
+
+Staff screens: saving a business, farm, sample campaign, sub-region or seed variety with a region typed in different capitals now saves it, and an unknown region gets a clear "nothing was saved" message instead of an error.
+
+## 2026.12.5.31
+
+No change you will see: GSM's developer tests no longer touch the live database role the app runs as.
+
+## 2026.12.5.30
+
+- An event you change or delete on the Farm app now updates GSM too: the change reaches every copy GSM holds, and a delete is reversible on GSM. If staff at GSM have already corrected that event, their correction is kept. When staff correct an event in GSM, its application or sowing record now follows the correction.
+
+## 2026.12.5.29
+
+- Staff map: deleting a paddock that other records still use now explains what is holding it, instead of failing with a server error. Nothing is deleted.
+
+## 2026.12.5.28
+
+- Behind-the-scenes fix: a staff account's regions are always saved as real region names, whatever their letter case; a name that is no region is refused with a clear message.
+
 ## 2026.12.5.27
 
 - Behind-the-scenes fix: staff map permissions treat a region name the same whatever its letter case.

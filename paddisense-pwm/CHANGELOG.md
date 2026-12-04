@@ -1,5 +1,47 @@
 # PaddiSense PWM — What's New
 
+## 2026.12.5
+
+- **A pump that takes a while to stop now clears its own alarm.** Some pumps run their engine down for a minute after
+  a stop. PWM still warns when one has not stopped after 15 seconds, and now, when it does read stopped, the warning on
+  your phone is replaced by "confirmed late". The warning also says the pump may stop late.
+- **Gates get the time they need.** PWM now waits for a gate's own travel time before saying it did not confirm, and
+  says "not confirmed yet" rather than "not accepted".
+- **The add-on's own login no longer uses admin/admin.** Signing in through Home Assistant is unchanged.
+
+## 2026.12.4
+
+- **A bay's level coming back after its drain closes is now called LEVEL RECOVERING, not BLOW OUT RISK.** The water at
+  the bay's depth sensor refills from the rest of the bay once its drain shuts. It goes on the Alerts list at the same
+  minute instead of buzzing your phone, and only while the level stays within 1 cm of where it was before the drain
+  opened and no water could have come in. PWM keeps watching the bay and sends BLOW OUT RISK the moment that stops being
+  true.
+- **A door moved from PWM's own screen is now written in the Activity log as "moved by a person from PWM's screen"**,
+  and the water check counts it as water that may have moved. It sends no notice.
+- **A bay that keeps rising with every door shut is now told**: BAY RISING SLOWLY when it rises 2 cm over 2 hours while in Flush or Pond (once each time; or rain). Everyone who gets BLOW OUT RISK gets it; change it on the Notifications page.
+
+## 2026.12.3.1
+
+- Behind-the-scenes test fix: no change to how PWM works.
+
+## 2026.12.3
+
+- **Fewer false "sensor drift" alarms while water is moving.** PWM no longer treats a bay as still while one of its
+  doors is open or moving, so a real rise in water level isn't mistaken for a faulty sensor.
+
+## 2026.12.2
+
+- **PWM never re-sends an old door command by mistake.** If PWM can't check its own record of recent door commands
+  when deciding whether to try a command again, it now holds off and tells you, rather than risking sending an older
+  open or close over a newer one.
+
+## 2026.12.1
+
+- **A door command missed while a board was offline is no longer lost.** If a board drops off for a moment just as PWM
+  goes to open or close one of its doors, PWM now remembers it and checks again once the board is back, and only sends it
+  if it is still needed and nobody has moved the door in the meantime. If PWM cannot tell where the door is, it says so
+  and alerts you rather than guessing.
+
 ## 2026.11.80
 
 - **No more false "DOOR MOVED BY HAND" right after Pond moves a door itself.** About a second after Pond opened or closed a

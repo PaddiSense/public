@@ -3,6 +3,258 @@
 > Plain-English release notes. The full technical changelog lives in the source repo
 > (`CHANGELOG.md`); this is the version that ships in the catalog.
 
+## 2026.12.5.127
+
+- On the phone, the Contacts buttons (Record contact, the wizard buttons, Save and the call-note rows) are big enough for a thumb again.
+
+## 2026.12.5.126
+
+- Internal tidy-up of GSM's zones and prescriptions code. Nothing you see changes.
+
+## 2026.12.5.125
+
+- A security update to one of GSM's software components. Nothing you see changes.
+
+## 2026.12.5.124
+
+- Fix: a farm map layer that takes too long to cut is now retried later, instead of showing an error.
+
+## 2026.12.5.123
+
+- Staff can now draw yield zones on a paddock and turn them into an approved variable-rate prescription to export
+  for the spreader (PDF, shapefile, or John Deere / CNH).
+
+## 2026.12.5.122
+
+- Staff can choose the satellite image provider in Settings (Copernicus for now). Nothing changes for growers.
+
+## 2026.12.5.121
+
+- Behind the scenes: the yield map and paddock stability now get satellite images the same way. Nothing changes on screen.
+
+## 2026.12.5.120
+
+- The daily satellite image fetch is now a simple on/off setting for staff, and starts off. Nothing changes for growers.
+
+## 2026.12.5.119
+
+- Staff tools for fetching satellite images (not yet on screen). Nothing changes for growers.
+
+## 2026.12.5.118
+
+- Groundwork for fetching satellite images. Nothing changes on screen yet.
+
+## 2026.12.5.117
+
+- Groundwork for saving paddock zones and prescriptions. Nothing changes on screen yet.
+
+## 2026.12.5.116
+
+- Behind-the-scenes code tidy-up. Nothing changes on screen.
+
+## 2026.12.5.115
+Real Time Rice's latest dashboard format is read, so this season's crops show their curves.
+
+## 2026.12.5.114
+Real Time Rice crops early in the season show their NDVI curve again; readings the season has not reached yet show as "no reading", never as zero. A crop with no readings at all now says so instead of showing empty charts.
+
+## 2026.12.5.113
+On a phone, the date in a form is now as large as its label, as the other fields already were.
+
+## 2026.12.5.112
+The events and hub pages on a phone use the same text sizes, spacing and button heights as the rest of the app. The farm page's satellite card (not switched on yet) can no longer start the same fetch twice from a double tap.
+
+## 2026.12.5.111
+Behind the scenes: GSM now keeps a record of each satellite image fetch, ready for the fetch history on the farm page.
+
+## 2026.12.5.110
+Behind the scenes: web pages can no longer contact the satellite provider directly; only the server fetches imagery.
+
+## 2026.12.5.109
+The RTR farm page is ready for a Satellite images card for admins: pick the dates, see what they hold, and fetch the pictures in one go. It appears once the satellite service is switched on.
+
+## 2026.12.5.108
+Daily backups work again, and the backup check now notices a backup that is missing records.
+
+## 2026.12.5.107
+Behind the scenes: satellite images now come through one service, ready for a second image source. Nothing changes on screen.
+
+## 2026.12.5.106
+Starting up uses much less memory on farms with large soil and vegetation maps, and a failed backup now says why.
+
+## 2026.12.5.105
+Admin → NDVI Satellite has a Preview of every stored satellite capture, ready for the move to the 10 m grid (it moves nothing). The grower phone pages use the standard sizes.
+
+## 2026.12.5.104
+On a phone or tablet, What's Near Me shows its text at the larger touch size (18 px) and its buttons are easier to tap.
+
+## 2026.12.5.103
+Admins can preview the satellite images already stored, before they move to the new 10 m grid.
+
+## 2026.12.5.102
+Behind-the-scenes update to the shared PaddiSense building blocks; nothing you see changes yet.
+
+## 2026.12.5.101
+Old Rice Watch link-open records are now cleared out on schedule.
+
+## 2026.12.5.100
+The Farm Planning pages use the same text sizes and control heights as the GIS map on a desktop. They were too big before. On a phone or tablet they keep their large touch sizes.
+
+## 2026.12.5.99
+The farm plan's drawing tools (points, lines, areas, shapes, notes, access routes and pins) are now on the Farm Planning Plan map, on the farm you pick there. The GIS map no longer shows any farm plan buttons or menu items.
+
+## 2026.12.5.98
+The NSW soil and vegetation map layers no longer overload the server on farms with very large vegetation areas.
+
+## 2026.12.5.97
+Satellite images now load in every format Copernicus sends, so crop pages fill in where they came back empty.
+
+## 2026.12.5.96
+Rice crops now get their satellite images (vigour, nitrogen and moisture) fetched automatically each day, within the agreed budget.
+
+## 2026.12.5.95
+Behind the scenes: we can work out the satellite cost of a season before spending anything.
+
+## 2026.12.5.94
+Rice Watch now keeps a crop even when the RTR file stops listing it, and shows it as "not in RTR's latest file" instead of losing it.
+
+## 2026.12.5.93
+Staff crop pages can show the patches that fell back in three strengths (small, medium and large drops), with the area of each.
+
+## 2026.12.5.92
+Behind the scenes: we can now fetch three satellite measures (vigour, nitrogen and moisture) for the price of one request. Nothing uses it yet.
+
+## 2026.12.5.91
+Behind the scenes: a test fix only. Nothing you see changes.
+
+## 2026.12.5.90
+Behind the scenes: our satellite image store can now hold more than one kind of image per date. Nothing you see changes yet.
+
+## 2026.12.5.89
+Staff RTR page on a phone: a shorter list of paddocks by date.
+
+## 2026.12.5.88
+Staff crop pages can now read three new measures from our own satellite images: the change since the last clear image, how even the crop is, and the patches that fell back.
+
+## 2026.12.5.87
+Staff RTR pages follow the shared text sizes.
+
+## 2026.12.5.86
+A small security fix in the Home Assistant link GSM uses. Restart Home Assistant once after this update.
+
+## 2026.12.5.85
+Text across the staff pages now follows the map's sizes: a little smaller on a computer, larger on a phone.
+
+## 2026.12.5.84
+Behind the scenes for staff pages only; nothing changes for growers.
+
+## 2026.12.5.83
+Staff RTR paddock page: the region average lists its farms.
+
+## 2026.12.5.82
+Behind the scenes for staff pages only; nothing changes for growers.
+
+## 2026.12.5.81
+Staff RTR paddock page: an Open in RTR dashboard button on desktop and iPad.
+
+## 2026.12.5.80
+Behind the scenes: an Open in Real Time Rice action, checked and recorded on each use (the page buttons follow).
+
+## 2026.12.5.79
+Staff RTR pages: easier-to-read text on desktop.
+
+## 2026.12.5.77
+Behind the scenes for staff pages only; nothing changes for growers.
+
+## 2026.12.5.76
+RTR (staff): the pages now look like the approved mocks. On a computer, the light V27 Timeline and outlined switches; on a
+phone, one row per paddock with its next date. Region buttons at the top, and a new "Paddocks by date" table (sort by PI,
+flowering or 22 %; next 14 days). The old RTR data pages are no longer linked.
+
+## 2026.12.5.75
+Behind the scenes for staff pages only; nothing changes for growers.
+
+## 2026.12.5.74
+RTR: picking a farm in the search shows its Farm Timeline on the same page; each paddock opens its crop page.
+
+## 2026.12.5.73
+RTR: one search box finds a farm or a business; a business shows the stages across all its farms. Smaller text and timeline rows. RTR left Insights (it is under In the field).
+
+## 2026.12.5.72
+RTR crop page: the region average, N at PI for each zone of the paddock against RTR's target, and an example from the paddock's own last season.
+
+## 2026.12.5.71
+Behind the scenes: the app's look now comes from the shared PaddiSense theme package. Nothing should look different.
+
+## 2026.12.5.70
+RTR: each crop's N uptake target band and its N uptake at PI per zone are kept with the crop; seasons that a
+new file does not include are no longer removed.
+
+## 2026.12.5.69
+RTR crop page: the phone layout, past years you can hide on the growth charts, and N uptake against RTR's own prediction at PI.
+
+## 2026.12.5.68
+RTR: staff can compare a crop with the average of the same variety across at least five farms in its region this
+season (no farm is named).
+
+## 2026.12.5.67
+Home and RTR statistics: yield figures appear only when the RTR file has them (never as 0); the paddock count tile is gone.
+
+## 2026.12.5.66
+RTR paddock page shows the cards for the crop's stage (nitrogen before PI, harvest dates at the end, results after harvest).
+Home: tap "Events today" to see those events. Events list: click a row to open the event and edit it; no ids on show.
+
+## 2026.12.5.65
+RTR: every card folds away from its heading and stays the way you left it; shorter card names.
+
+## 2026.12.5.64
+RTR paddock page: Growth vs history compares this crop with the variety's last 7 seasons or all crops on the farm.
+
+## 2026.12.5.63
+RTR: each paddock page opens with its stage line and milestone dates; the RTR page shows every paddock's stages for a business.
+
+## 2026.12.5.62
+On the map, a paddock's Farm Plan button now opens the farm in Farm Planning, and Open CRM is at the top of the business card.
+
+## 2026.12.5.61
+Real Time Rice files go in the main Import data upload, like any other file. Rice watch is now called RTR, and has a tile under Insights too.
+
+## 2026.12.5.60
+Rice watch: open a farm to see its rice paddocks on a map — how each compares with past crops, what changed since the last image, or which are close to PI. Tap a paddock for its details.
+
+## 2026.12.5.59
+No change you will see: the office can load each grower's Real Time Rice link from one file, and a grower's dashboard shared across farms now shows each farm only its own paddocks.
+
+## 2026.12.5.58
+Rice watch: a list of the rice paddocks that need a look today, and a page for each paddock with its latest satellite images and its growth curve against the same variety on that farm. Admins can fetch a farm's Real Time Rice data straight away instead of waiting for the morning.
+
+## 2026.12.5.57
+Import pages show a big spinning wheel while a file is read or applied, and a second click does nothing. Crops Near Me on a computer (no location) still lets you pick a variety and see it on the map.
+
+## 2026.12.5.56
+No change you will see: an office import pressed twice is now refused cleanly instead of risking a double write.
+
+## 2026.12.5.55
+No change you will see yet: the office's Rice watch gains a farm map, a history band and the latest satellite images.
+
+## 2026.12.5.54
+No change you will see yet: an office page that estimates a yield map from deliveries and satellite images. It switches on later.
+
+## 2026.12.5.53
+No change you will see: a further lock so one grower's portal can only ever read that grower's own farms.
+
+## 2026.12.5.52
+No change you will see: a new office tool that measures which parts of a paddock stay low or high year after year.
+
+## 2026.12.5.51
+No change you will see yet: the office can now keep each NSW farm's soil and vegetation maps.
+
+## 2026.12.5.50
+No change you will see: the office map search can now look up people for staff, within their own regions.
+
+## 2026.12.5.49
+MapRice files now also update paddocks that were drawn by hand or from a shapefile (PaddiSense-drawn ones are still kept), and a crop on a moved paddock lands on its new outline.
+
 ## 2026.12.5.48
 Held boundaries: the map shows GSM's paddocks (named) under the MapRice shape's outline, and how much they overlap. Import results: find a farm by its number, Farm Ref or business; farms with nothing changed are folded into one line. Farm Planning: the business search is the same as the GIS map's.
 

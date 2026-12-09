@@ -1,5 +1,59 @@
 # PaddiSense PWM — What's New
 
+## 2026.12.9
+
+- Same as 2026.12.8.1 below: Bay Settings water depth numbers stay put after pressing + or −.
+
+## 2026.12.8.1
+
+- **Bay Settings water depth numbers stay put.** After pressing + or − on Min or Optimal, the new number now stays on screen (it used to jump back until the page was refreshed).
+
+## 2026.12.8
+
+This update brings together everything since 2026.12.5: **Pond** (three levels) and **Flush** (one level; the hold
+pauses if a bay drops below it), plus the Bay Settings and phone layout changes listed below.
+
+## 2026.12.7.3
+
+- **Flush hold time fits on a phone.** It now sits under its + and − buttons on one line instead of wrapping.
+
+## 2026.12.7.2
+
+- **Flush hold time in hours and minutes** (for example "1 hr 25 mins"), without seconds.
+- **Bigger + and − buttons** on the live depth, with "cm" under the number.
+- **Timers on one line** in Bay Settings, and on a phone the cards no longer get narrower as they nest.
+
+## 2026.12.7.1
+
+- **Flush shows one level.** In Flush, Bay Settings → Water Depth has one setting, **Flush level**, instead of Min and
+  Optimal.
+- **Pump fuel ring is easier to read.** It shows whole hours left (for example "12 hrs", or "<1 hr" when it is nearly
+  out) and the words stay inside the circle on a phone.
+
+## 2026.12.7
+
+- **Flush uses one level.** A Flush bay fills to its Flush level (its Min), settles, holds for its timer, then
+  releases. Optimal only matters in Pond.
+- **A dip pauses the hold.** If a bay drops below its Flush level during its hold, the timer pauses with the time it
+  had left, and carries on once the bay is back at its level. It no longer starts the hold again or refills from the
+  hold. Raising the Flush level during a hold pauses it the same way until the water reaches the new level.
+- **You are told if a bay stays paused.** After 4 hours paused you get "Flush not progressing", naming the bay and the
+  time it has left, then every 2 hours while the supply is open.
+- The supply stays open during the hold, as before, so water keeps reaching the bays below.
+- **Bay Settings is easier on a phone.** The − and + buttons sit on one line either side of the value, opening one
+  card no longer makes the page jump, and the live depth no longer runs off a narrow screen.
+
+## 2026.12.6
+
+- **Each bay now has three levels: Min, Optimal and Safety Limit.** A bay starts refilling once it has stayed below
+  Min, and stops once it has stayed at Optimal. Optimal starts at your Min, so nothing changes until you move it.
+  Safety Limit is the old Max.
+- **One settle time per bay.** "Sensor Settle Period" replaces the Flush settle, Resupply and Close supply times. Each
+  bay starts on the longest of its Flush settle and Close supply. Set it per bay to suit how its water moves; a bay
+  that used to wait longer below Min before refilling may now refill sooner.
+- **Over the Safety Limit, PWM opens the bay's drain** in Flush as well as Pond, and closes it again once the bay is
+  back below. A bay with no PWM drain door gets a message to let it out by hand.
+
 ## 2026.12.5
 
 - **A pump that takes a while to stop now clears its own alarm.** Some pumps run their engine down for a minute after

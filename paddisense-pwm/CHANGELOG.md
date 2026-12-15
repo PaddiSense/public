@@ -1,5 +1,140 @@
 # PaddiSense PWM — What's New
 
+## 2026.12.33
+
+- **Fewer, better alerts.** No slow-filling alerts while the pumps are off, the same alert won't repeat for 2 hours unless things get worse, and one odd reading won't set off a burst alarm.
+- **Drains and refills.** A bay that drops below Min refills from above once its drain has settled.
+
+## 2026.12.32
+
+- **Your hand on the switch wins.** Close a gate with its board switch and PWM leaves it closed for the hand-hold time instead of reopening it.
+
+## 2026.12.31
+
+- **Licence on Home.** A Licence tile shows whether the box is licensed and takes you to the licence page.
+- **Tidier screens.** Labels wrap cleanly and the water map says when a bay's water source isn't set.
+
+## 2026.12.30
+
+- **Draining doesn't fool Pond.** While a bay's drain is open, or just after it shuts, Pond doesn't treat the dip in that reading as "below Min".
+- **Any Hold on a hungry bay warns.** Even a door held at the position Pond wants now tells you when its bay is below Min.
+
+## 2026.12.29
+
+- **No false "moved by hand" after a Wi-Fi drop.** If a board drops off Wi-Fi for a moment while a door is moving, PWM now knows the door was finishing its own move.
+
+## 2026.12.28
+
+- **A held door won't starve a bay quietly.** If a door you've put on Hold is keeping a bay below its Min, PWM now tells you, and says to turn Hold off so Pond can fill it.
+
+## 2026.12.27
+
+- **Licence page.** A licensed box shows a tick, and the owner can see the licence details and replace the licence from the same page.
+- **Pond levels.** In Pond, Min and Optimal now stay at least 1 cm apart as you set them.
+
+## 2026.12.26
+
+- **Better on an iPad.** Paddock tabs are a sensible size, and a door's flush stages save as soon as you leave the box — no Save button to find.
+
+## 2026.12.25
+
+- **Hold leaves the door where it is.** Turning Hold on no longer moves the door — a closed door stays closed. Your own buttons and the slider still move it.
+- **Shared doors are clearer.** A door between two bays only offers the next bay's depth sensor when the board has a second one; otherwise it tells you where that bay's depth is read.
+
+## 2026.12.24
+
+- **Tap a bay on the water map.** A panel opens with that bay's doors and checks; swipe or use the arrows to step through the bays in the order the water flows.
+- **Bay info on your phone.** Each bay card now starts with a Bay info row, to rename the bay, see its plumbing or delete it.
+- **Better on small screens.** The desktop pages' top bar and the paddock-setup map now fit a phone-width window.
+
+## 2026.12.23
+
+- **Flush controls on your phone.** Restart hold and Stop & reset flush, and the step-by-step view of each automation, are now on the phone too.
+- **Removing an added Depth 2 asks first.** You'll see which board, and Cancel changes nothing.
+- **Tidier Wi-Fi name fix.** The fix button has its own row and the saved message stays on the card.
+
+## 2026.12.22
+
+- **Fewer false alarms after a door moves.** While the water settles after a door moves, PWM waits; when the settle ends it judges the bay from the level it settled to. Water that comes in or goes out the wrong way during the settle is still told, once, when it ends.
+- **Clearer activity log.** The supply-open alert and the Wi-Fi name fix now read in plain words.
+
+## 2026.12.21
+
+- **Behind-the-scenes checks.** Stronger internal tests; nothing changes on your screens.
+
+## 2026.12.20
+
+- **Door cards keep up.** PWM now listens only to its own boards, so a door you move by hand shows on its card straight away, even on a busy farm.
+
+## 2026.12.19
+
+- **No more phantom second depth sensor.** Boards that had a second depth added by mistake (and show LOOP FAULT) now say so on their card, with a button to remove it. Re-flash the board afterwards.
+- **New alert: Supply open, not rising.** If a bay's supply has been open for 2 hours and the water isn't rising, you're told once, with the channel level, so you can check the supply.
+- **Wi-Fi names with spaces and numbers work.** If your farm's Wi-Fi name picked up stray quote marks, the Firmware tab offers to fix it. Re-flash each board afterwards.
+
+## 2026.12.18
+
+- **Tidier door and bay settings.** Small layout and wording fixes on the Door Behaviour and bay settings screens.
+
+## 2026.12.17
+
+- **New: the Water map.** In the paddock editor, the Water map shows how water flows from each inlet through your bays and doors, checks the layout in plain words, and says what Pond and Flush will do. If something in the layout would stop automation, it tells you what and which door to change.
+- **Two inlets can take turns or run at the same time** — set it on the Water map.
+
+## 2026.12.16
+
+- **Pond: a starved bay closes its drain even when the bay below can't be read.** It never opens a door onto a bay it can't read.
+- **Moving a door slider now moves an open door straight away.** It no longer waits for the next pass. A closed door is never opened by the slider, and a door opened fully for bank safety stays fully open.
+- **Fewer false water alarms right after a door moves.** The level is given time to settle before it's judged. A real recovery or leak is still reported once it has settled, and a fast blow-out is reported at once.
+
+## 2026.12.15
+
+- **Pond: a starved bay closes its drain.** A bay that hasn't reached Optimal for its Starvation time now shuts the door into the bay below, so it stops losing water.
+
+## 2026.12.14
+
+- **A door moving part-way says where it's going:** "Moving to 80%" instead of CLOSING in red when you set a door to a part-way stop.
+- **Pond relief waits for the bay's own settle time** before opening or closing, instead of a fixed 2 or 5 minutes.
+- **Falling water alerts:** after the first alert, each further alert waits for a bigger drop, so you get fewer repeats.
+- **Depths:** the raw sensor reading is now kept beside the corrected depth.
+
+## 2026.12.13
+
+- **Door Behaviour, one place per bay:** each bay's supply and drain doors, their Flush opening stages, door 2's "Follows door 1 / Hand only" and "Door 2 in Pond", and each board's Wi-Fi drop are set together. Gate cards now point there.
+- **No false "pump board lost" after PWM restarts:** PWM now waits up to 2 minutes to read a running pump's board before calling it lost.
+- **No false "moved by hand" after PWM closes a door:** the last few seconds of a door's own close are no longer mistaken for someone moving it.
+- **Wi-Fi** is spelled the same way everywhere on the board setup pages.
+
+## 2026.12.12
+
+- **Doors shared between paddocks:** the paddock below now owns the door, and the bays either side are treated as one chain.
+- **Pond with a bottom bay offline:** if you accept that a bottom bay is offline, Pond keeps running the rest of the paddock.
+- **Door 2 in Pond:** each door 2 can be set to "Close only" (the default) or "Open and close".
+- **Flashing a board:** the flash page shows the exact Wi-Fi name the board will join, and warns you if the name looks wrong.
+- **Logs:** every command PWM sends now leaves one line in the add-on log.
+
+## 2026.12.11
+
+- **Pond fixes from 2026.12.9.2 are included:** a covered bay that settles below Min refills during first fill, and a short dip no longer restarts the settle timer.
+- **Automation page, per bay:** tap a Pond or Flush bay to see its depth, running timers, what it is waiting for and its doors.
+- **Each depth says how fresh it is:** "steady" when the sensor is reporting and the water hasn't moved, or "read 6 mins ago".
+- **When the automation ends:** Flush and Pond now have separate settings for what the doors do.
+- **Manual switches:** a switch stuck on, or flicking on and off, is shown as MANUAL SWITCH FAULT instead of PWM fighting it.
+- **Depth export:** download a season of bay depths, pumps and gates as a file.
+- **Door history:** a door shows its last moves and whether each one was confirmed.
+- **Desktop: no side menu.** Every page opens from the home tiles.
+- **From Off, the mode button now asks "Start an automation on <paddock>?"** — then tap again for Pond.
+- **Paddock Setup:** a card's long summary now wraps under its title, and the arrow always shows.
+- **Paddock Setup:** "When the Automation Ends" is now called **End of Automation Action**, and its card shows just that title.
+
+## 2026.12.10
+
+- **Pond: Starvation time up to 8 days.** A bay's Starvation time can now be set anywhere from 1 hour to 8 days (it stopped at 2 days).
+
+- **Pond: Optimal stays at least 1 cm above Min.** Raise Min close to Optimal and Optimal moves up with it; lower Optimal close to Min and Min moves down. If that would go past the Safety Limit (or below the lowest Min), nothing changes and the screen says why. Bays already set with Min = Optimal stay as they are until you next press Min or Optimal.
+- **Pond bay colours:** red below Min, green between Min and Optimal, blue above Optimal.
+- **Door buttons:** a gate with a name shows just its name.
+
 ## 2026.12.9
 
 - Same as 2026.12.8.1 below: Bay Settings water depth numbers stay put after pressing + or −.

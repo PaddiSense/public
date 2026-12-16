@@ -1,5 +1,22 @@
 # PaddiSense PWM — What's New
 
+## 2026.12.36
+
+- **The right pump, the right alarm.** When the pumps are off, Pond now checks the pump of the bay a door actually feeds before staying quiet — a lower bay on a different pump still alarms while its own pump runs.
+- **Clearer step words.** A door that opened late now reads "sent, but the door hadn't confirmed it in time", not "NOT sent".
+
+## 2026.12.35
+
+- **Pond tells you why.** When Pond is not moving a bay, its card says why: still deciding, or what is holding each door — and when it last checked.
+- **No board, plainly.** A gate with no board shows a clear amber label.
+- **Fewer false blow-out alarms.** Water coming back through a bay's own open inlet is no longer called a blow-out.
+
+## 2026.12.34
+
+- **Hold here means here.** Tap Hold here while a door is moving and it stops where it is.
+- **Know when a bay is full.** A new alert tells you when a bay reaches Optimal.
+- **Choose your paddocks.** Each notification group can pick which paddocks each alert covers.
+
 ## 2026.12.33
 
 - **Fewer, better alerts.** No slow-filling alerts while the pumps are off, the same alert won't repeat for 2 hours unless things get worse, and one odd reading won't set off a burst alarm.

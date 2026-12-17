@@ -1,5 +1,17 @@
 # PaddiSense PWM — What's New
 
+## 2026.12.38
+
+- **Fewer false BLOW OUT RISK alarms.** A small dip in the bay feeding yours no longer raises a blow-out alarm on its own while your bay is near its normal level and the shared gate is shut. The alarm now says what set it off.
+- **A door that won't open always tells you.** If Pond wants a door open and it isn't opening, the alert reaches your ticked groups even while the pumps are off.
+- **One alert retired.** "Channel unreadable" is gone from the alert list and the card; your other notification choices are unchanged.
+
+## 2026.12.37
+
+- **Bay 1 fills and stops on its own depth.** If the supply channel level can't be read, Pond no longer leaves bay 1's inlet as it is. It closes the inlet when the bay is over Max or full, and opens it when the bay needs water, saying the backflow check was skipped.
+- **Notification groups save cleanly.** Saving a group's paddock choice no longer logs a mismatch.
+- **Confirm remove fits.** The button for a bay removed in Farm shows its whole label on phones and iPads.
+
 ## 2026.12.36
 
 - **The right pump, the right alarm.** When the pumps are off, Pond now checks the pump of the bay a door actually feeds before staying quiet — a lower bay on a different pump still alarms while its own pump runs.

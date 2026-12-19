@@ -1,5 +1,11 @@
 # PaddiSense PWM — What's New
 
+## 2026.12.39
+
+- **No false BLOW OUT RISK from your own screen.** Moving a door from PWM's screen no longer counts as water coming in; only a move by hand or from an unknown source does.
+- **A failed depth probe no longer leaves the inlet stuck.** If a bay's probe fails while its board is online, the inlet does what that gate's No-WiFi setting says (close, open or hold) after the time you set on the gate page.
+- **IRRIGATION BLOCKED tells you what the inlet is doing** and what it will do next.
+
 ## 2026.12.38
 
 - **Fewer false BLOW OUT RISK alarms.** A small dip in the bay feeding yours no longer raises a blow-out alarm on its own while your bay is near its normal level and the shared gate is shut. The alarm now says what set it off.
